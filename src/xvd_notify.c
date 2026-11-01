@@ -153,7 +153,7 @@ xvd_notify_init(XvdInstance *Inst,
 /*		if (!node)*/
 /*			Inst->gauge_notifications = FALSE;*/
 
-		g_list_free (caps_list);
+		g_list_free_full (caps_list, g_free);
 	}
 
 	Inst->notification = notify_notification_new ("Xfce4-Volumed", NULL, NULL);
