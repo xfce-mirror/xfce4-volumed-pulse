@@ -4,7 +4,7 @@
 # FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
 # 
 # Translators:
-# Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2024
+# Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026
 # 
 #, fuzzy
 msgid ""
@@ -13,7 +13,7 @@ msgstr ""
 "Report-Msgid-Bugs-To: https://gitlab.xfce.org/\n"
 "POT-Creation-Date: 2024-04-10 00:51+0200\n"
 "PO-Revision-Date: 2024-04-09 14:25+0000\n"
-"Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2024\n"
+"Last-Translator: Baurzhan Muftakhidinov <baurthefirst@gmail.com>, 2026\n"
 "Language-Team: Kazakh (https://app.transifex.com/xfce/teams/16840/kk/)\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -23,12 +23,12 @@ msgstr ""
 
 #: data/xfce4-volumed-pulse.desktop.in.in:5
 msgid "XFCE Volume Daemon (Pulseaudio)"
-msgstr "XFCE дыбыс деңгейінің қызметі (Pulseaudio)"
+msgstr "Xfce дыбыс деңгейі қызметі (PulseAudio)"
 
 #: data/xfce4-volumed-pulse.desktop.in.in:6
 msgid ""
 "Daemon managing the volume multimedia keys and displaying volume "
 "notifications for Pulseaudio"
 msgstr ""
-"Дыбыс деңгейінің мультимедия пернелерін өңдейтін және Pulseaudio үшін "
-"хабарламаларды көрсететін қызмет"
+"Дыбыс деңгейін реттейтін мультимедиа пернелерін өңдеп, PulseAudio "
+"хабарландыруларын көрсететін қызмет"
