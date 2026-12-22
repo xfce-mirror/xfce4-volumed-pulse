@@ -273,11 +273,7 @@ xvd_connect_to_pulse (XvdInstance *i)
 {
   pa_context_flags_t flags = PA_CONTEXT_NOFAIL;
 
-  if (i->pulse_context)
-    {
-      pa_context_unref (i->pulse_context);
-      i->pulse_context = NULL;
-    }
+  g_clear_pointer (&i->pulse_context, pa_context_unref);
 
   i->pulse_context = pa_context_new (pa_glib_mainloop_get_api (i->pa_main_loop),
                                      XVD_APPNAME);
