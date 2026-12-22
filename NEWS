@@ -1,3 +1,25 @@
+0.3.1 (2026-12-22)
+=====
+- Rename po/POTFILES.in to po/POTFILES
+- gobject-linter: Fix use_clear_functions
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- Fix a leak with notify_get_server_caps
+- I18n: Update po/LINGUAS list
+- build: Bump libnotify required version and remove dead code
+- cppcheck: Fix unsignedLessThanZero
+- cppcheck: Fix syntaxError
+- gobject-linter: Fix use_clear_functions
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- build: Fix typo in optimization level
+- I18n: Update po/LINGUAS list
+- I18n: Update po/LINGUAS list
+- Remove autotools build
+- Translation Updates:
+  Czech, Georgian, Indonesian, Kazakh, Lao, Latin, Latvian, Thai,
+  Uyghur
+
 0.3.0 (2025-05-21)
 =====
 Meson has been added as a build system in this release, and the
